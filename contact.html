@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Showroom — inox | Kerala</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C9A833',
+        'light-primary': '#5C1D13',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#793327',
+        'light-on-primary-container': '#FF9E8D',
+        'light-secondary': '#476369',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CAE8EF',
+        'light-on-secondary-container': '#4D696F',
+        'light-tertiary': '#725C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C9A833',
+        'light-on-tertiary-container': '#4E3E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#251A08',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#EDD7BA',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF2E3',
+        'light-surface-container': '#FFEBD2',
+        'light-surface-container-high': '#FBE5C8',
+        'light-surface-container-highest': '#F5DFC2',
+        'light-on-surface': '#251A08',
+        'light-surface-variant': '#F7DDD8',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#87726F',
+        'light-outline-variant': '#DAC1BD',
+        'light-inverse-surface': '#3B2E1B',
+        'light-inverse-on-surface': '#FFEEDA',
+        'light-inverse-primary': '#FFB4A6',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A6',
+        'dark-on-primary': '#591B11',
+        'dark-primary-container': '#793327',
+        'dark-on-primary-container': '#FF9E8D',
+        'dark-secondary': '#AECCD2',
+        'dark-on-secondary': '#18343A',
+        'dark-secondary-container': '#2F4B51',
+        'dark-on-secondary-container': '#9DBAC1',
+        'dark-tertiary': '#E7C44C',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#C9A833',
+        'dark-on-tertiary-container': '#4E3E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C1203',
+        'dark-on-background': '#F5DFC2',
+        'dark-surface': '#1C1203',
+        'dark-surface-dim': '#1C1203',
+        'dark-surface-bright': '#443723',
+        'dark-surface-container-lowest': '#160C01',
+        'dark-surface-container-low': '#251A08',
+        'dark-surface-container': '#291E0B',
+        'dark-surface-container-high': '#342815',
+        'dark-surface-container-highest': '#40331F',
+        'dark-on-surface': '#F5DFC2',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BD',
+        'dark-outline': '#A28C88',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#F5DFC2',
+        'dark-inverse-on-surface': '#3B2E1B',
+        'dark-inverse-primary': '#94483A',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Bodoni Moda"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style>.ld body{opacity:0}body{transition:opacity .25s}</style><script>document.documentElement.classList.add("ld");setTimeout(function(){document.documentElement.classList.remove("ld")},2500)</script></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased" data-page="c">
+<div class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- 1. Top Menu -->
+<header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+<a class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" href="index.html">
+<span class="w-8 h-8 rounded-sm border border-accent flex items-center justify-center bg-light-surface-container-low">
+<span class="w-2.5 h-4 border border-light-primary rounded-none"></span>
+</span>
+<span class="flex flex-col">
+<span class="font-headline text-headline-md text-light-on-surface tracking-tight leading-none" data-design-text-token="headline-md">inox</span>
+<span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-widest leading-none mt-1" data-design-text-token="label-md">Kerala</span>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="index.html">Home</a>
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="doors.html">Doors</a>
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="about.html">About</a>
+<a class="font-label text-label-lg text-light-primary border-b-2 border-accent pb-1 transition-colors duration-state-change" data-design-text-token="label-lg" href="contact.html">Contact</a>
+</nav>
+<!-- Mobile Menu Toggle -->
+<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change cursor-pointer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<nav aria-label="Mobile navigation" class="hidden md:hidden bg-light-surface-container-low border-t border-light-outline-variant px-gutter-lg py-gutter-lg" id="mobile-nav-drawer">
+<div class="flex flex-col gap-gutter-md">
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="index.html">Home</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="doors.html">Doors</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="about.html">About</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-primary py-2" data-design-text-token="label-lg" href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+<main class="flex-1">
+<!-- Page Header -->
+<section class="bg-light-surface-container-low border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="flex flex-col gap-gutter-md max-w-2xl">
+<div class="w-12 h-0.5 bg-accent"></div>
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" data-e="c-t1">Visit Our Showroom</h1>
+<p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg" data-e="c-t2">
+              Speak with our Kochi architectural door specialists for custom measurements, wood finishes, or a site visit anywhere in Kerala.
+            </p>
+</div>
+</div>
+</section>
+<!-- Contact Grid: WhatsApp + Map + Enquiry Form -->
+<section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+<!-- Left Column: Direct WhatsApp + Showroom Info + Map Area -->
+<div class="lg:col-span-5 flex flex-col gap-gutter-xl">
+<!-- Direct WhatsApp Card -->
+<article class="bg-light-surface border border-light-outline-variant rounded p-8 flex flex-col gap-gutter-lg" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<header class="flex flex-col gap-2">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-widest" data-design-text-token="label-md" data-e="c-t3">Instant Consultation</span>
+<h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-e="c-t4">Chat with Us on WhatsApp</h2>
+<p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md" data-e="c-t5">
+                  Share your doorway dimensions or house plan and get a quick quote from our Palarivattom showroom team.
+                </p>
+</header>
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-6 py-4 rounded-sm transition-colors duration-state-change ease-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20custom%20doors%20for%20my%20home." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+<div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+<div class="flex items-start gap-3">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-tertiary mt-0.5">location_on</span>
+<p class="font-body text-body-md text-light-on-surface" data-b="address" data-design-text-token="body-md">
+                    NH 66 Bypass, Palarivattom, Kochi, Kerala 682025
+                  </p>
+</div>
+<div class="flex items-center gap-3">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-tertiary">call</span>
+<a class="font-body text-body-md text-light-on-surface hover:text-light-primary tabular-nums" data-design-text-token="body-md" href="tel:+914842358410">
+                    +91 484 235 8410
+                  </a>
+</div>
+<div class="flex items-start gap-3">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-tertiary mt-0.5">schedule</span>
+<p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-b="hours" data-design-text-token="body-md">
+                    Mon – Sat: 9:30 AM – 7:30 PM • Sun: 10:30 AM – 4:00 PM
+                  </p>
+</div>
+</div>
+</article>
+<!-- Map Area -->
+<div class="bg-light-surface-container-low border border-light-outline-variant rounded overflow-hidden">
+<div class="relative h-64 bg-light-surface-container flex flex-col items-center justify-center p-6 overflow-hidden">
+<!-- Architectural Street Grid Illustration -->
+<div class="absolute inset-0 opacity-30">
+<div class="absolute top-1/3 inset-x-0 h-px bg-light-outline"></div>
+<div class="absolute top-2/3 inset-x-0 h-px bg-light-outline"></div>
+<div class="absolute left-1/3 inset-y-0 w-px bg-light-outline"></div>
+<div class="absolute left-2/3 inset-y-0 w-px bg-light-outline"></div>
+<div class="absolute inset-x-0 top-1/2 h-3 bg-light-surface-dim -rotate-6"></div>
+<div class="absolute inset-y-0 left-1/2 w-2 bg-light-surface-dim rotate-12"></div>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-3 text-center">
+<span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center border-2 border-accent">
+<span aria-hidden="true" class="material-symbols-outlined text-headline-md">location_on</span>
+</span>
+<div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-4 py-2.5">
+<p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md" data-e="c-t6">inox Showroom, Palarivattom</p>
+<p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm" data-e="c-t7">NH 66 Bypass • Kochi 682025</p>
+</div>
+</div>
+</div>
+<div class="p-4 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-4">
+<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-e="c-t8">Parking available at showroom</span>
+<a class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-light-primary-container" data-b="map" data-design-text-token="label-lg" href="https://maps.google.com/?q=Palarivattom+NH+66+Bypass+Kochi+Kerala" rel="noopener noreferrer" target="_blank">
+<span>Open Map</span>
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Right Column: Enquiry Form -->
+<div class="lg:col-span-7">
+<div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-8 md:p-10">
+<div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+<div class="w-10 h-0.5 bg-accent"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg" data-e="c-t9">
+                  Send an Enquiry
+                </h2>
+<p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md" data-e="c-t10">
+                  Tell us about your project, preferred material, and approximate door count. We respond within one business day.
+                </p>
+</div>
+<form class="flex flex-col gap-gutter-lg" id="enquiry-form">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+<div class="flex flex-col gap-2">
+<label class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" for="customer-name">Your Name</label>
+<input class="w-full bg-light-surface border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60" id="customer-name" name="name" placeholder="e.g. Rajesh Nair" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" for="customer-phone">Phone / WhatsApp</label>
+<input class="w-full bg-light-surface border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60" id="customer-phone" name="phone" placeholder="+91 98470 00000" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+<div class="flex flex-col gap-2">
+<label class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" for="door-material">Door Category</label>
+<select class="w-full bg-light-surface border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface" id="door-material" name="material">
+<option value="Wooden Doors">Wooden Doors (Teak / Flush / Carved)</option>
+<option value="Steel Doors">Steel Security Doors</option>
+<option value="FRP Doors">FRP Bathroom Doors</option>
+<option value="PVC Doors">PVC Doors</option>
+<option value="Full Home Package">Full Home Door Package</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" for="customer-city">Location in Kerala</label>
+<input class="w-full bg-light-surface border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60" id="customer-city" name="city" placeholder="e.g. Kochi, Thrissur, Kottayam" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" for="customer-message">Message &amp; Approximate Sizes</label>
+<textarea class="w-full bg-light-surface border border-light-outline-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary rounded-sm px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60" id="customer-message" name="message" placeholder="Share your door count, opening sizes, or preferred finish..." required="" rows="4"></textarea>
+</div>
+<div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+<button class="inline-flex items-center justify-center gap-2.5 bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-8 py-4 rounded-sm transition-colors duration-state-change ease-state-change cursor-pointer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Send Enquiry</span>
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">arrow_forward</span>
+</button>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Free site measurement in Kochi &amp; Ernakulam.
+                  </p>
+</div>
+<div class="hidden bg-light-surface-container-low border border-accent rounded-sm p-4 flex items-center gap-3" id="form-confirmation">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg text-light-primary">check_circle</span>
+<p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Thank you! Your enquiry has been received. Our Kochi showroom team will call you shortly.
+                  </p>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 6. Footer -->
+<footer class="bg-light-inverse-surface text-light-inverse-on-surface">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline/40">
+<!-- Brand Column -->
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-sm border border-accent flex items-center justify-center">
+<span class="w-2.5 h-4 border border-light-inverse-on-surface rounded-none"></span>
+</span>
+<span class="font-headline text-headline-md text-light-inverse-on-surface" data-design-text-token="headline-md">inox</span>
+</div>
+<p class="font-body text-body-md text-light-inverse-on-surface/80 text-pretty" data-design-text-token="body-md">
+              Bespoke architectural doors &amp; entrance craftsmanship in Kerala, India.
+            </p>
+</div>
+<!-- Address -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Showroom Address</h3>
+<p class="font-body text-body-md text-light-inverse-on-surface/90 text-pretty" data-b="address" data-design-text-token="body-md">
+              NH 66 Bypass, Palarivattom<br/>
+              Kochi, Kerala 682025, India
+            </p>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Phone &amp; WhatsApp</h3>
+<a class="font-body text-body-md text-light-inverse-on-surface hover:text-accent transition-colors duration-state-change tabular-nums" data-design-text-token="body-md" href="tel:+914842358410">
+              +91 484 235 8410
+            </a>
+<a class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-accent transition-colors duration-state-change tabular-nums" data-b="wl" data-design-text-token="body-md" href="https://wa.me/914842358410" rel="noopener noreferrer" target="_blank">
+              +91 98470 58410 (WhatsApp)
+            </a>
+</div>
+<!-- Opening Hours -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Opening Hours</h3>
+<p class="font-body text-body-md text-light-inverse-on-surface/90 tabular-nums" data-b="hours" data-design-text-token="body-md">
+              Mon – Sat: 9:30 AM – 7:30 PM<br/>
+              Sunday: 10:30 AM – 4:00 PM
+            </p>
+</div>
+</div>
+<div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-md text-light-inverse-on-surface/70" data-design-text-token="body-md">
+            © 2026 inox Doors Kerala. All rights reserved.
+          </p>
+<p class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">
+            Crafted for Kerala Homes
+          </p>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        drawer.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var form = document.getElementById('enquiry-form');
+      var confirmation = document.getElementById('form-confirmation');
+      if (form && confirmation) {
+              }
+    })();
+  </script>
+<script src="shop.js" type="module"></script></body></html>

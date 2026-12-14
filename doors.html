@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doors Collection — inox | Kerala</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C9A833',
+        'light-primary': '#5C1D13',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#793327',
+        'light-on-primary-container': '#FF9E8D',
+        'light-secondary': '#476369',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CAE8EF',
+        'light-on-secondary-container': '#4D696F',
+        'light-tertiary': '#725C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C9A833',
+        'light-on-tertiary-container': '#4E3E00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#251A08',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#EDD7BA',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF2E3',
+        'light-surface-container': '#FFEBD2',
+        'light-surface-container-high': '#FBE5C8',
+        'light-surface-container-highest': '#F5DFC2',
+        'light-on-surface': '#251A08',
+        'light-surface-variant': '#F7DDD8',
+        'light-on-surface-variant': '#544340',
+        'light-outline': '#87726F',
+        'light-outline-variant': '#DAC1BD',
+        'light-inverse-surface': '#3B2E1B',
+        'light-inverse-on-surface': '#FFEEDA',
+        'light-inverse-primary': '#FFB4A6',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A6',
+        'dark-on-primary': '#591B11',
+        'dark-primary-container': '#793327',
+        'dark-on-primary-container': '#FF9E8D',
+        'dark-secondary': '#AECCD2',
+        'dark-on-secondary': '#18343A',
+        'dark-secondary-container': '#2F4B51',
+        'dark-on-secondary-container': '#9DBAC1',
+        'dark-tertiary': '#E7C44C',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#C9A833',
+        'dark-on-tertiary-container': '#4E3E00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1C1203',
+        'dark-on-background': '#F5DFC2',
+        'dark-surface': '#1C1203',
+        'dark-surface-dim': '#1C1203',
+        'dark-surface-bright': '#443723',
+        'dark-surface-container-lowest': '#160C01',
+        'dark-surface-container-low': '#251A08',
+        'dark-surface-container': '#291E0B',
+        'dark-surface-container-high': '#342815',
+        'dark-surface-container-highest': '#40331F',
+        'dark-on-surface': '#F5DFC2',
+        'dark-surface-variant': '#544340',
+        'dark-on-surface-variant': '#DAC1BD',
+        'dark-outline': '#A28C88',
+        'dark-outline-variant': '#544340',
+        'dark-inverse-surface': '#F5DFC2',
+        'dark-inverse-on-surface': '#3B2E1B',
+        'dark-inverse-primary': '#94483A',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Bodoni Moda"', 'sans-serif'],
+        'headline': ['"Bodoni Moda"', 'sans-serif'],
+        'title': ['"Bodoni Moda"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '250ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style>.ld body{opacity:0}body{transition:opacity .25s}</style><script>document.documentElement.classList.add("ld");setTimeout(function(){document.documentElement.classList.remove("ld")},2500)</script></head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased" data-page="d">
+<div class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- 1. Top Menu -->
+<header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+<a class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent" href="index.html">
+<span class="w-8 h-8 rounded-sm border border-accent flex items-center justify-center bg-light-surface-container-low">
+<span class="w-2.5 h-4 border border-light-primary rounded-none"></span>
+</span>
+<span class="flex flex-col">
+<span class="font-headline text-headline-md text-light-on-surface tracking-tight leading-none" data-design-text-token="headline-md">inox</span>
+<span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-widest leading-none mt-1" data-design-text-token="label-md">Kerala</span>
+</span>
+</a>
+<nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="index.html">Home</a>
+<a class="font-label text-label-lg text-light-primary border-b-2 border-accent pb-1 transition-colors duration-state-change" data-design-text-token="label-lg" href="doors.html">Doors</a>
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="about.html">About</a>
+<a class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 border-b-2 border-transparent hover:border-accent transition-colors duration-state-change" data-design-text-token="label-lg" href="contact.html">Contact</a>
+</nav>
+<!-- Mobile Menu Toggle -->
+<button aria-controls="mobile-nav-drawer" aria-expanded="false" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent transition-colors duration-state-change ease-state-change cursor-pointer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" id="mobile-menu-toggle" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<nav aria-label="Mobile navigation" class="hidden md:hidden bg-light-surface-container-low border-t border-light-outline-variant px-gutter-lg py-gutter-lg" id="mobile-nav-drawer">
+<div class="flex flex-col gap-gutter-md">
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="index.html">Home</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-primary py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="doors.html">Doors</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2 border-b border-light-outline-variant" data-design-text-token="label-lg" href="about.html">About</a>
+<a class="mobile-nav-link font-label text-label-lg text-light-on-surface py-2" data-design-text-token="label-lg" href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+<main class="flex-1">
+<!-- Page Header -->
+<section class="bg-light-surface-container-low border-b border-light-outline-variant">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+<div class="flex flex-col gap-gutter-md max-w-2xl">
+<div class="w-12 h-0.5 bg-accent"></div>
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" data-e="d-t1">Door Collection</h1>
+<p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg" data-e="d-t2">
+                Browse our complete range of wooden, steel, FRP, and PVC doors—crafted to custom dimensions for Kerala homes.
+              </p>
+</div>
+<p class="font-label text-label-lg text-light-tertiary tabular-nums" data-design-text-token="label-lg" id="product-count">
+              Showing 8 doors
+            </p>
+</div>
+<!-- Material Filter Bar -->
+<div aria-label="Filter doors by material" class="mt-gutter-xl flex flex-wrap items-center gap-gutter-sm" role="tablist">
+<button aria-selected="true" class="filter-btn bg-light-primary text-light-on-primary border border-light-primary px-5 py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change cursor-pointer" data-filter="all" role="tab" type="button">
+<span data-design-text-token="label-lg">All Doors</span>
+</button>
+<button aria-selected="false" class="filter-btn bg-light-surface text-light-on-surface border border-light-outline-variant hover:border-accent px-5 py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change cursor-pointer" data-filter="wooden" role="tab" type="button">
+<span data-design-text-token="label-lg">Wooden Doors</span>
+</button>
+<button aria-selected="false" class="filter-btn bg-light-surface text-light-on-surface border border-light-outline-variant hover:border-accent px-5 py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change cursor-pointer" data-filter="steel" role="tab" type="button">
+<span data-design-text-token="label-lg">Steel Doors</span>
+</button>
+<button aria-selected="false" class="filter-btn bg-light-surface text-light-on-surface border border-light-outline-variant hover:border-accent px-5 py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change cursor-pointer" data-filter="frp" role="tab" type="button">
+<span data-design-text-token="label-lg">FRP Doors</span>
+</button>
+<button aria-selected="false" class="filter-btn bg-light-surface text-light-on-surface border border-light-outline-variant hover:border-accent px-5 py-2.5 rounded-sm font-label text-label-lg transition-colors duration-state-change cursor-pointer" data-filter="pvc" role="tab" type="button">
+<span data-design-text-token="label-lg">PVC Doors</span>
+</button>
+</div>
+</div>
+</section>
+<!-- All Products Grid -->
+<section class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch" id="doors-grid">
+<!-- 1. Teak Panel Door (Wooden) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="wooden">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Teak Panel Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDtaMGp3Oh9sek7IMj8gdqZvNC4bqbhX-L49WrbeevJ6pgVfVc9i19pHD_48zHSq4rgxm7WbqqzNzklGc3oLW2bwBTeUHn5usBcU58o599oEHM-jyqaw89JRNZISJLy6IpSHdG0WgAlKjcLkd0yz0cYnPivbtjxW97_oezRJwpW9ok1E6hR3kvS7dJIbvcuolvKmK3GZViwo399o59VlTpR9Cb5mF5aD5CgoTel8p6XqxxE60VWFoHmm3Y"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Wooden Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Teak Panel Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Solid Seasoned Teak Wood • 38 mm</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Teak%20Panel%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 2. Steel Security Door (Steel) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="steel">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Steel Security Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCXDqy6P6E1JJhX3KlCNHAMO9CkHD2c6W5dIkTT7r06bfKJDtARywuYs-Ilbx35w56aRxyApLITrl7ZTb6f2UpCOqC8Z8LD9iSImoWw5_k9FVkY7dm8p3-ZzPNO0w4l-KIE4UXF-wZf-NaZQ3LBibiojrVPNdLDWZvcEl5Tq82UdU61LBUFXwtbzjs84njskXG2ID4cuqBRaxc4oxSdiAeKprm1lfU4EJSIiyfXhaIowf6xam2QThFBqA"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Steel Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Steel Security Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Galvanised Steel &amp; Gold Inlay • Multi-Lock</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Steel%20Security%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 3. FRP Bathroom Door (FRP) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="frp">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="FRP Bathroom Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDEVE2XiF_KvNTCPimeMHvd7QhUsZPeTBRS9S83gx6UbylkusMtplopDhPDJs5eGWh_rjscVWWOJQR0kG7qRCM28Kjjs7QKwKOSGDXlPGYvGkQm-anvljy3UxKlrgUJ4KLKjGeaEFVXbgbpcJ7NEZjEZ5IW1IYQ33jjwS0FTcsfv50KUv6XD0qMszzWRFgXcizkiQ6Hd2uB7HTOnsKky7fDTWiM-prfxhC8-oULwJpl6nRlLbe8pFgj2B0"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">FRP Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">FRP Bathroom Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Waterproof FRP Composite • Walnut Grain</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20FRP%20Bathroom%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 4. PVC Door (PVC) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="pvc">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="PVC Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrDHeakyTgPixlwAUUTvS-2N5ztpLeUchSPf8piasmrieUFDN9XzRTi0MQ2xKaeWP4DoJyk25aIjibUn3a3fx1cOdTm_fFgDE-SXzvRivk1V_kg15DejAg6BNSFCg0IwpgDkesMlVFnXo-pBLUmvtOWf0svEiOpYrO75OWjZ2iFwyGJ9yWyAEbF_ofidADv8e9aQcdyYUA0Cb-gVVYJCOATWciDFCSscNenV9v5b9Dto6yvmO7F-Yt7C"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">PVC Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">PVC Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Multi-Chamber uPVC Profile • Termite-Proof</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20PVC%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 5. Flush Door (Wooden) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="wooden">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Flush Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrAsiVD6JGbClQ5mwGk9BxoKAm0DzRVx3jDMYoZbBnNMOA87W4H6wr2xinYhDGoAv9N9ZSbMAtCW9etPJDF3Wy86cVb9-DtiirX7MD4VR8zJ6tE-PdD02njM_-wfTgEQEHLFAzvtKBB_jrT7qnUv4Ez-I1Fxm3Y0lMQOAy-iUqPwfdetYnogwAJFoVwKUJDyOsMuRdwnJaC43x8MAnHgaWJVoPmoOVnsd3GfTWPBl7LWYq2hEx0h4ZtQeO8"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Wooden Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Flush Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Teak Veneer &amp; Solid Core • 32 mm</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Flush%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 6. Carved Main Door (Wooden) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="wooden">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Carved Main Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrBGwT9Vqi6NbUM7NQDl1SRmdFzC4buUOH_e5_jCZSaUNekFMzMsaUzJLrJgKl0QceIBQNn55n-3jYG76AzYIkvdsV56tRymFUc-xAI2zK8vcS0QHljgyerDJbBqd7E65mlFPM5x5ntFOA3oCdn2LMQwaPhwb5734jRUXNtgVNGkbjcUh4gOTUld3fWWUbmb4Kg4IprSKtOhZwbPTZiZAtPgxHP1LPpOvPrUOqSfa5MuTTcx3yUpYvpdSb8jS5c"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Wooden Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Carved Main Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Hand-Carved Kerala Teak • 45 mm</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Carved%20Main%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 7. Bronze Trim Steel Door (Steel) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="steel">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Bronze Trim Steel Entrance Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCQuOgauXVtE5o9XYGeaWOtBBXigFJj3fSHQw48LOyt3wIj3ihVSmLM0-oW6t3tAylxs_amJd1o8i3RtlYFS7VdJs7Fa37V9gCvkzeq8YLbMeJV3rtChYGnf9v68U49nuGxMoadsjBR7-NXbAYkQuR_PaG-azpLcPsHVdiEeRGafs9kblp1UvOxIUoS4o-yP3HkduaZ44Qyw4tdcOKKe7m0DdhGvoX6NWZ7DIf4zYXgGAd_w75m79wh"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Steel Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bronze Trim Steel Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Powder-Coated Steel &amp; Brass Trim</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Bronze%20Trim%20Steel%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+<!-- 8. Coastal Oak PVC Door (PVC) -->
+<article class="door-card group bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full transition-colors duration-card-hover ease-card-hover hover:border-accent" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-material="pvc">
+<div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container-low">
+<img alt="Coastal Oak PVC Door" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrBngJTpnknCbC5RLcxN8pHqhGzKatx5LRGFkFu0P56la3qpKnFqmk8WH_mzuUZeTYIYYyws7MD4JGfGZItHke-JjSYrdFz2vxAUuX43bsfSDDDmYnQjHgPaJNjEhDRZc5fBRXKPqJp2jAFhWCNEUqOZyTPS6ArtKhrqZV1L8vfzMJJdArrTdwFZO_OdR9DSuugq3fRqbwDjjUuIXFvTgy4eb1xdstgCeH9FF7tUItT8VNQ2VwlS"/>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-5">
+<header class="flex flex-col gap-1.5">
+<span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">PVC Door</span>
+<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Coastal Oak PVC Door</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ivory &amp; Oak-Trimmed uPVC</p>
+</header>
+<footer class="pt-2">
+<a class="inline-flex items-center justify-center gap-2.5 w-full bg-light-surface-container-lowest border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent px-5 py-3 rounded-sm transition-colors duration-state-change ease-state-change" href="https://wa.me/914842358410?text=Hello%20inox%2C%20I%20would%20like%20to%20enquire%20about%20the%20Coastal%20Oak%20PVC%20Door." rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-body-lg">chat</span>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+</a>
+</footer>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- 6. Footer -->
+<footer class="bg-light-inverse-surface text-light-inverse-on-surface">
+<div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-section-sm md:py-section-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-light-outline/40">
+<!-- Brand Column -->
+<div class="flex flex-col gap-gutter-md">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-sm border border-accent flex items-center justify-center">
+<span class="w-2.5 h-4 border border-light-inverse-on-surface rounded-none"></span>
+</span>
+<span class="font-headline text-headline-md text-light-inverse-on-surface" data-design-text-token="headline-md">inox</span>
+</div>
+<p class="font-body text-body-md text-light-inverse-on-surface/80 text-pretty" data-design-text-token="body-md">
+              Bespoke architectural doors &amp; entrance craftsmanship in Kerala, India.
+            </p>
+</div>
+<!-- Address -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Showroom Address</h3>
+<p class="font-body text-body-md text-light-inverse-on-surface/90 text-pretty" data-b="address" data-design-text-token="body-md">
+              NH 66 Bypass, Palarivattom<br/>
+              Kochi, Kerala 682025, India
+            </p>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Phone &amp; WhatsApp</h3>
+<a class="font-body text-body-md text-light-inverse-on-surface hover:text-accent transition-colors duration-state-change tabular-nums" data-design-text-token="body-md" href="tel:+914842358410">
+              +91 484 235 8410
+            </a>
+<a class="font-body text-body-md text-light-inverse-on-surface/80 hover:text-accent transition-colors duration-state-change tabular-nums" data-b="wl" data-design-text-token="body-md" href="https://wa.me/914842358410" rel="noopener noreferrer" target="_blank">
+              +91 98470 58410 (WhatsApp)
+            </a>
+</div>
+<!-- Opening Hours -->
+<div class="flex flex-col gap-gutter-sm">
+<h3 class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">Opening Hours</h3>
+<p class="font-body text-body-md text-light-inverse-on-surface/90 tabular-nums" data-b="hours" data-design-text-token="body-md">
+              Mon – Sat: 9:30 AM – 7:30 PM<br/>
+              Sunday: 10:30 AM – 4:00 PM
+            </p>
+</div>
+</div>
+<div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+<p class="font-body text-body-md text-light-inverse-on-surface/70" data-design-text-token="body-md">
+            © 2026 inox Doors Kerala. All rights reserved.
+          </p>
+<p class="font-label text-label-md text-accent uppercase tracking-widest" data-design-text-token="label-md">
+            Crafted for Kerala Homes
+          </p>
+</div>
+</div>
+</footer>
+</div>
+<script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var isHidden = drawer.classList.contains('hidden');
+          drawer.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        drawer.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            drawer.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      var filterButtons = document.querySelectorAll('.filter-btn');
+      var cards = {forEach:function(f){document.querySelectorAll('.door-card').forEach(f)}};
+      var countEl = document.getElementById('product-count');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (b) {
+            var isMatch = b === btn;
+            b.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+            if (isMatch) {
+              b.classList.remove('bg-light-surface', 'text-light-on-surface', 'border-light-outline-variant');
+              b.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+              b.classList.add('bg-light-surface', 'text-light-on-surface', 'border-light-outline-variant');
+            }
+          });
+
+          var visibleCount = 0;
+          cards.forEach(function (card) {
+            var mat = card.getAttribute('data-material');
+            var show = selected === 'all' || mat === selected;
+            if (show) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          if (countEl) {
+            countEl.textContent = 'Showing ' + visibleCount + (visibleCount === 1 ? ' door' : ' doors');
+          }
+        });
+      });
+    })();
+  </script>
+<script src="shop.js" type="module"></script></body></html>
